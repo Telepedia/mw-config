@@ -7,6 +7,7 @@ use MediaWiki\Logger\Monolog\SyslogHandler;
 use MediaWiki\Logger\Monolog\WikiProcessor;
 use MediaWiki\Logger\MonologSpi;
 use Monolog\Handler\NullHandler;
+use Monolog\LogRecord;
 use Monolog\Handler\SamplingHandler;
 use Monolog\Handler\WhatFailureGroupHandler;
 use Monolog\Processor\PsrLogMessageProcessor;
@@ -27,9 +28,9 @@ $wmgMonologProcessors = [
 	],
 	'tpconfig' => [
 		'factory' => static function () {
-			return static function ( array $record ) {
+			return static function ( LogRecord $record ) {
 				global $wgLBFactoryConf, $wgDBname;
-				$record['extra']['shard'] = $wgLBFactoryConf['sectionsByDB'][$wgDBname] ?? 'c1';
+				$record->extra['shard'] = $wgLBFactoryConf['sectionsByDB'][$wgDBname] ?? 'c1';
 
 				return $record;
 			};
@@ -37,10 +38,10 @@ $wmgMonologProcessors = [
 	],
 	'tpfields' => [
 		'factory' => static function () {
-			return static function ( array $record ) {
-				$record['extra']['application_name'] = 'mediawiki';
-				$record['extra']['mediawiki_channel'] = $record['channel'] ?? '';
-				$record['extra']['level_name'] = $record['level_name'] ?? '';
+			return static function ( LogRecord $record ) {
+				$record->extra['application_name'] = 'mediawiki';
+				$record->extra['mediawiki_channel'] = $record->channel;
+				$record->extra['level_name'] = $record->level->getName();
 
 				return $record;
 			};
@@ -213,7 +214,7 @@ $wgMWLoggerDefaultSpi = [
 	'args' => [ $wmgMonologConfig ],
 ];
 
-if ( $wgCommandLineMode ) {
+if ( PHP_SAPI === 'cli' ) {
 	ini_set( 'display_startup_errors', 1 );
 	ini_set( 'display_errors', 1 );
 
