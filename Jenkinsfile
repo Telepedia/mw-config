@@ -2,9 +2,12 @@ pipeline {
   agent any
 
   options {
-    // raise this temporarily whilst we build PHP ourselves because docker is taking too long
-    timeout(time: 45, unit: 'MINUTES')
+    timeout(time: 90, unit: 'MINUTES')
     disableConcurrentBuilds()
+  }
+
+  parameters {
+    booleanParam(name: 'deploy', defaultValue: true, description: 'Trigger mediawiki-deploy after a successful build')
   }
 
   environment {
@@ -101,6 +104,7 @@ pipeline {
     }
 
     stage('Deploy') {
+      when { expression { params.deploy } }
       steps {
         build job: 'mediawiki-deploy',
               parameters: [string(name: 'release', value: env.RELEASE)],

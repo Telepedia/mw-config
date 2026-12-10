@@ -1106,5 +1106,9 @@ if (
 // destroy cache before this time because I'm lazy
 $wgCacheEpoch = '20260913170500';
 
+if ( getenv( 'MW_READ_ONLY' ) && PHP_SAPI !== 'cli' ) {
+	$wgReadOnly = getenv( 'MW_READ_ONLY' );
+}
+
 // Don't need a global here
 unset( $wi );
