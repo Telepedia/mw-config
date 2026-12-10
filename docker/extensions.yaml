@@ -1310,7 +1310,7 @@ ConfigCentre:
   repo_url: git@github.com:Telepedia/mediawiki-extensions-configcentre.git
   github: true
   private: true
-  commit: d09815e7af8418c25699e2c5e8e32c8d58104a3d
+  commit: 178c9044e4a5b1090fe92667bf8a6767643bf610
 TelepediaCore:
   branch: main
   path: extensions/TelepediaCore
@@ -1346,14 +1346,14 @@ RequestToBeForgotten:
   branch: main
   path: extensions/RequestToBeForgotten
   repo_url: https://github.com/Telepedia/mediawiki-extensions-rtbf
-  commit: 9700697e6dc473a27c4b12bc2e5228072ceba11e
+  commit: 8194ec0a180c4837a59748a4c37e7c79f1eea246
 Agora:
   branch: main
   path: extensions/Agora
   repo_url: git@github.com:Telepedia/mediawiki-extensions-agora.git
   github: true
   private: true
-  commit: 7089434612c70b3461b1453541d56362a92be456
+  commit: de1ce4d70466258940869fa68dceb90e110a52c7
 SpeciallyCursed:
   branch: main
   path: extensions/SpeciallyCursed
