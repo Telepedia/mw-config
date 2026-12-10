@@ -865,7 +865,7 @@ PortableInfobox:
   branch: main
   path: extensions/PortableInfobox
   repo_url: https://github.com/Universal-Omega/PortableInfobox
-  commit: 60c09a75d023eac1da3a63945d0a4a9678fc86db
+  commit: eec3b41c1032ceddb90c6d38bd71cf514ec1f13f
 ProofreadPage:
   branch: REL1_47
   path: extensions/ProofreadPage
@@ -1316,7 +1316,7 @@ TelepediaCore:
   path: extensions/TelepediaCore
   repo_url: https://github.com/telepedia/telepediacore
   composer: true
-  commit: 77fbe87bd81e3c7cd31d9799c9521edd4e5c3cdb
+  commit: 51b758c4d57586ef4063b6dee095a94c77e753b0
 Citizen:
   branch: main
   path: skins/Citizen
