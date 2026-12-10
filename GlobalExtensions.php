@@ -5,8 +5,7 @@ wfLoadExtensions( [
 	'Cloudflare',
 	'ConfirmEdit',
 	'ConfirmEdit/Turnstile',
-	// Disabled for 1.47 update ugh
-	//'GTag',
+	'GTag',
 	'TelepediaAds',
 	'ProtectSite',
 	'CheckUser',
@@ -21,7 +20,7 @@ wfLoadExtensions( [
 	'GlobalPermissions',
 	'GlobalBlocking',
 	'UserProfileV2',
-	// 'UAM',
+	'UAM',
 	'Sentinel',
 	'TelepediaCore',
 	'ConfigCentre',

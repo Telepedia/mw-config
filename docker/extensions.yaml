@@ -388,7 +388,7 @@ GTag:
   branch: master
   path: extensions/GTag
   repo_url: https://github.com/Telepedia/mediawiki-GTag
-  commit: 59b403cd7bc7929a97f74859398d0076a5794d24
+  commit: 7e67fa042f4ddefb7c1feac2dfa9547fb090da32
 Gadgets:
   branch: REL1_47
   path: extensions/Gadgets
@@ -1298,7 +1298,7 @@ UAM:
   repo_url: https://gitlab.com/telepedia/extensions/uam
   private: true
   gitlab: true
-  commit: cfcb5ba2dc6bdcf99c396bb2eea5851296c9cdd3
+  commit: 14aaabe8f695550e05370031be177b7f5c658b8d
 TableProgressTracking:
   branch: main
   path: extensions/TableProgressTracking
