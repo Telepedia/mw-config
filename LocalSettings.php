@@ -797,6 +797,9 @@ $wgConf->settings += [
 			],
 			'virtual-oathauth' => [
 				'db' => 'centralauth'
+			],
+			'virtual-oauth' => [
+				'db' => 'metawiki'
 			]
 		]
 	],

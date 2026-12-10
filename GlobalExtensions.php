@@ -5,7 +5,8 @@ wfLoadExtensions( [
 	'Cloudflare',
 	'ConfirmEdit',
 	'ConfirmEdit/Turnstile',
-	'GTag',
+	// Disabled for 1.47 update ugh
+	//'GTag',
 	'TelepediaAds',
 	'ProtectSite',
 	'CheckUser',
