@@ -1272,7 +1272,7 @@ Sentinel:
   repo_url: https://gitlab.com/telepedia/extensions/sentinel
   gitlab: true
   private: true
-  commit: f0fcdde9bfa9bf0308222397c848ab1b6e89f9ee
+  commit: 7aac1dd639e0c4b97ef41644c7b0bdbf436e79e4
 EmbedVideo:
   branch: master
   path: extensions/EmbedVideo
@@ -1298,7 +1298,7 @@ UAM:
   repo_url: https://gitlab.com/telepedia/extensions/uam
   private: true
   gitlab: true
-  commit: 14aaabe8f695550e05370031be177b7f5c658b8d
+  commit: d151849836334b3b14f6b207f4fe1c021ae2f429
 TableProgressTracking:
   branch: main
   path: extensions/TableProgressTracking
