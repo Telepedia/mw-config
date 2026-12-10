@@ -1386,3 +1386,9 @@ Beacon:
   path: extensions/Beacon
   repo_url: https://github.com/Telepedia/mediawiki-extensions-notifications
   github: true
+Prism:
+  branch: main
+  path: skins/Prism
+  repo_url: git@github.com:Telepedia/mediawiki-skins-prism.git
+  github: true
+  private: true
