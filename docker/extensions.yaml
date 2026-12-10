@@ -1381,3 +1381,8 @@ SearchDigest:
   path: extensions/SearchDigest
   repo_url: https://github.com/weirdgloop/mediawiki-extensions-SearchDigest.git
   commit: 7e2876fb7b75453ceb27f3840552452dfa763c8f
+Beacon:
+  branch: main
+  path: extensions/Beacon
+  repo_url: https://github.com/Telepedia/mediawiki-extensions-notifications
+  github: true
