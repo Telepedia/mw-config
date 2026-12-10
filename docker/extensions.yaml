@@ -875,7 +875,7 @@ ProtectSite:
   branch: master
   path: extensions/ProtectSite
   repo_url: https://github.com/wikimedia/mediawiki-extensions-ProtectSite
-  commit: 6d5f3dec963dea9850419445a83389255b349b7a
+  commit: 9ee794819edd8f5ea5f247b4c3a3a2de89dbaf2c
 ProtectionIndicator:
   branch: REL1_47
   path: extensions/ProtectionIndicator
@@ -1277,7 +1277,7 @@ EmbedVideo:
   branch: master
   path: extensions/EmbedVideo
   repo_url: https://github.com/StarCitizenWiki/mediawiki-extensions-EmbedVideo.git
-  commit: db22ad784d259d97a8574dde2a32fa3ec015e0b6
+  commit: 34d1e95f22bbc50723968dd0700b6672d75f6106
 Cloudflare:
   branch: main
   path: extensions/Cloudflare
@@ -1316,7 +1316,7 @@ TelepediaCore:
   path: extensions/TelepediaCore
   repo_url: https://github.com/telepedia/telepediacore
   composer: true
-  commit: 51b758c4d57586ef4063b6dee095a94c77e753b0
+  commit: ccff9c4fa9ddb7ff4cf7707580f7c7ae4d08a64d
 Citizen:
   branch: main
   path: skins/Citizen
@@ -1333,7 +1333,7 @@ MissingWiki:
   repo_url: https://gitlab.com/telepedia/extensions/missingwiki
   private: true
   gitlab: true
-  commit: 0260e9fd707a947c276043eee63c57ab56752413
+  commit: be6c5f7ad2bcf178178707ca4f168e79a8c89b76
 CreateWiki:
   branch: main
   path: extensions/CreateWiki
@@ -1341,12 +1341,12 @@ CreateWiki:
   github: true
   private: true
   composer: true
-  commit: 14cc3b209380645a8be8d4e785de46e320b07ee3
+  commit: 635a6a559a51732a2bc718e1ff27aee900204db5
 RequestToBeForgotten:
   branch: main
   path: extensions/RequestToBeForgotten
   repo_url: https://github.com/Telepedia/mediawiki-extensions-rtbf
-  commit: 8194ec0a180c4837a59748a4c37e7c79f1eea246
+  commit: 5453b6d69fb7e562adfab0a2f5caa0df8870d705
 Agora:
   branch: main
   path: extensions/Agora
