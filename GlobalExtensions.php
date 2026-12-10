@@ -16,7 +16,6 @@ wfLoadExtensions( [
 	'SpamBlacklist',
 	// Disable for now, this adds approx 200ms latency to an edit constructing an IPSet
 	//'StopForumSpam',
-	'Interwiki',
 	'OAuth',
 	'GlobalPermissions',
 	'GlobalBlocking',
