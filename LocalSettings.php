@@ -367,6 +367,17 @@ $wgConf->settings += [
 			],
 		],
 	],
+	// Temporarily disable Parsoid in 1.47 as many of our wikis use PortableInfoboxes and therefore
+	// appear broken
+	'wgUseParsoidParser' => [
+		'default' => false,
+	],
+	'wgUseParsoidLinksUpdate' => [
+		'default' => false,
+	],
+	'wgUseParsoidMessages' => [
+		'default' => false,
+	],
 	'wgParsoidSettings' => [
 		'default' => [
 			'useSelser' => true,
