@@ -676,8 +676,8 @@ MobileDetect:
 MobileFrontend:
   branch: REL1_47
   path: extensions/MobileFrontend
-  repo_url: https://github.com/wikimedia/mediawiki-extensions-MobileFrontend
-  commit: 35a2384a3725709c017acc45b6f4eebcaa3f9d8e
+  repo_url: https://github.com/Telepedia/mediawiki-extensions-MobileFrontend
+  commit: 7425618548a36d392a525b7db26a0fe2db042fb7
 MobileTabsPlugin:
   branch: master
   path: extensions/MobileTabsPlugin
