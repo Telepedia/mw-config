@@ -1,8 +1,8 @@
 3D:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/3D
   repo_url: https://github.com/wikimedia/mediawiki-extensions-3D
-  commit: ce6f468034584ceb488493006f4f7c68e4ff995e
+  commit: ce8e62c021d559d63c40ced17a30bda13ae64aaf
 AJAXPoll:
   branch: master
   path: extensions/AJAXPoll
@@ -15,67 +15,67 @@ AWS:
   composer: true
   commit: 5feebeb7ab477fa4499fac4d99d271939ed7eae8
 AbuseFilter:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/AbuseFilter
   repo_url: https://github.com/wikimedia/mediawiki-extensions-AbuseFilter
   composer: true
-  commit: fb8697e75f685bc9317f7794925f7ac4175d7622
+  commit: 78c3564ce50842f9cb63d95294d4aa6336e16dd1
 AddHTMLMetaAndTitle:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/AddHTMLMetaAndTitle
   repo_url: https://github.com/wikimedia/mediawiki-extensions-AddHTMLMetaAndTitle
-  commit: 42dd23a2f1fb26ab478e975373edf92e3dbbabf7
+  commit: 873ec079b4b47a33b784bafca8b73778aaec7ee3
 AdminLinks:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/AdminLinks
   repo_url: https://github.com/wikimedia/mediawiki-extensions-AdminLinks
-  commit: 2cec5625270e3659003f9768dc57a4dfbc7f3a22
+  commit: dc653a663e12ba44bb8c71ea3bf02df019e6539c
 Anisa:
-  branch: REL1_43
+  branch: REL1_47
   path: skins/Anisa
   repo_url: https://github.com/wikimedia/mediawiki-skins-Anisa
-  commit: 38d97bdfe3015aff658b8e020cc6f5ef358fc7bb
+  commit: 9927b89c9e8b35a5f9dbe2b54e17c506510c2668
 AntiSpoof:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/AntiSpoof
   repo_url: https://github.com/wikimedia/mediawiki-extensions-AntiSpoof
   composer: true
-  commit: fe9ef3b1e4ae25754234401496b5403e9a938521
+  commit: 9ff89d134e69c41cbe2e311b925092dc6d9ed635
 ApprovedRevs:
   branch: master
   path: extensions/ApprovedRevs
   repo_url: https://github.com/wikimedia/mediawiki-extensions-ApprovedRevs
   commit: 0e8f80b5a4bfa9c9a69b0512c87a934dd66713a6
 Arrays:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Arrays
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Arrays
-  commit: 5150f76340afeaecfcfa1f49f318ad3472a39b61
+  commit: e68e7f096a84202f17e2cfcd231efef58774c8a7
 ArticleCreationWorkflow:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/ArticleCreationWorkflow
   repo_url: https://github.com/wikimedia/mediawiki-extensions-ArticleCreationWorkflow
-  commit: 7dc66aa33a58880b51c74a8236ddd5ca02857b7b
+  commit: d27344fac1935d73492855ed1cd44ffe26ac717c
 ArticlePlaceholder:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/ArticlePlaceholder
   repo_url: https://github.com/wikimedia/mediawiki-extensions-ArticlePlaceholder
-  commit: 6f846fa17d0440bf1ef8fbca39d60149a115f827
+  commit: 9d6f93e842363dba49fbf1fd850b36c4edbbe22a
 ArticleRatings:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/ArticleRatings
   repo_url: https://github.com/wikimedia/mediawiki-extensions-ArticleRatings
-  commit: ba5ce6dde45f8e9c616bdc8ee4e0f30a1ad955dd
+  commit: 324aa9543c1ab1ed816434b1c78f7f09a3cb04ca
 ArticleToCategory2:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/ArticleToCategory2
   repo_url: https://github.com/wikimedia/mediawiki-extensions-ArticleToCategory2
-  commit: 8ca6d7ea3a8712ee75523a30abb70624157f7e01
+  commit: 1be04493e2bf528fd61ce1ad229167efb7063422
 AuthorProtect:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/AuthorProtect
   repo_url: https://github.com/wikimedia/mediawiki-extensions-AuthorProtect
-  commit: 6d9f6d88804d914034bebc85a9e352a7a12ecb19
+  commit: fd924b9ef5419f1da7929aa995cf74d7610f15fc
 AutoCreateCategoryPages:
   branch: master
   path: extensions/AutoCreateCategoryPages
@@ -87,25 +87,25 @@ AutoCreatePage:
   repo_url: https://github.com/Universal-Omega/AutoCreatePage
   commit: 77058a0239ddb7eeb46ccc2c5e150f5c23505951
 Babel:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Babel
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Babel
-  commit: 3dfeda78806994bc881b33498c624fe16bb6717f
+  commit: 4211541715871ab47cbbb2ccd559aa79fa5aefd8
 BetaFeatures:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/BetaFeatures
   repo_url: https://github.com/wikimedia/mediawiki-extensions-BetaFeatures
-  commit: 85c13e96a59083430072a31bccd57e7bbf34cea1
+  commit: 97f65e9b83cdc177db2598adebf82f9eb56c9dee
 BlogPage:
   branch: master
   path: extensions/BlogPage
   repo_url: https://github.com/wikimedia/mediawiki-extensions-BlogPage
   commit: f1af50329588cdafe48b31d85608ebe0b5e0f3ef
 BlueSky:
-  branch: REL1_43
+  branch: REL1_47
   path: skins/BlueSky
   repo_url: https://github.com/wikimedia/mediawiki-skins-BlueSky
-  commit: 896151a88f926eedd417ac628575be4946c4e62f
+  commit: b897e9c6ad2e641273f68e901056eb3040171e79
 Bootstrap:
   branch: master
   path: extensions/Bootstrap
@@ -113,372 +113,372 @@ Bootstrap:
   composer: true
   commit: bd5c8e083b7d74deefdad460d254accb0604eaa2
 CSS:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/CSS
   repo_url: https://github.com/wikimedia/mediawiki-extensions-CSS
-  commit: a55991b1a69c5f1423205bfc109180f03a085b8d
+  commit: 29b3f090d42ee316c3432f2a944c986785564971
 Calendar:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Calendar
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Calendar
-  commit: 29ee04824b7e5b8479dc9b881158b45d34a08cb9
+  commit: d9cd40f4fb72862dd9ba06656f02ed9bf47f3aa5
 Capiunto:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Capiunto
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Capiunto
-  commit: 896d783e4120b4a73976470b9f4925742e28666d
+  commit: a4f7f6c72f6bcf813208ec7c284629febea9349a
 Cargo:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Cargo
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Cargo
-  commit: de2e27a2535d0c1ec98fab0b0757beb4622fe9d0
+  commit: 8154943b0c1b29c5dabb96521fc632daedb17e2a
 CategoryExplorer:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/CategoryExplorer
   repo_url: https://github.com/wikimedia/mediawiki-extensions-CategoryExplorer
-  commit: 3cc01a9b1e951118d661e2bcde7f91edea592398
+  commit: 1abd510aa9e17401f9cdb3f15ebdc53e8c40f828
 CategorySortHeaders:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/CategorySortHeaders
   repo_url: https://github.com/wikimedia/mediawiki-extensions-CategorySortHeaders
-  commit: fbabd6876459b17134d03720705a64069da91043
+  commit: 343f0265690a1ac6d97b00680cd883f0070abbb6
 CategoryTree:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/CategoryTree
   repo_url: https://github.com/wikimedia/mediawiki-extensions-CategoryTree
-  commit: 7dcd9c8b4e4421e86e7eeda4e7a9236abc28e3f3
+  commit: 8e8cfb96a5f57179c56ed1faa978cd6e58931eae
 CentralAuth:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/CentralAuth
   repo_url: https://github.com/wikimedia/mediawiki-extensions-CentralAuth
-  commit: 1bd61c9d1937fc04aa8055c7eb50cba747415bec
+  commit: b89bd16cb0310d541f37557dbdad037c1d308f9e
 CentralNotice:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/CentralNotice
   repo_url: https://github.com/wikimedia/mediawiki-extensions-CentralNotice
-  commit: 48dc9d17ac7d7b9f95f0e742b372da9a391df38e
+  commit: 59fe443872ddba5f13a5b20311f1409e4683dbb5
 CharInsert:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/CharInsert
   repo_url: https://github.com/wikimedia/mediawiki-extensions-CharInsert
-  commit: 1d6fb033969ffb4aea334e3a323df8cc0a6e3c35
+  commit: d37eb2aa7b55d2844cf891a25eef9592099e56e1
 CheckUser:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/CheckUser
   repo_url: https://github.com/wikimedia/mediawiki-extensions-CheckUser
-  commit: 78589958bffec94d89ecd887f97389ad2aee8af7
+  commit: 84e1a9b74b05aaf9d2078b7e302266fd9d959f0d
 Cite:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Cite
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Cite
-  commit: 3d26dee8551caf4b92bcb8788a29873ade96f1af
+  commit: a20ba30e02d2ef1892d6fcadbff6218b65ecf167
 CiteThisPage:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/CiteThisPage
   repo_url: https://github.com/wikimedia/mediawiki-extensions-CiteThisPage
-  commit: 53ea9c2ba8693fe56847dcbfd0fe77e2de141381
+  commit: 92bc6845eaa7e61a151415d4efa418c15bf73b83
 CleanChanges:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/CleanChanges
   repo_url: https://github.com/wikimedia/mediawiki-extensions-CleanChanges
-  commit: 928b901cdfda39825c5b491234b0b43714bfa0f3
+  commit: 8e013299e6eb398a6d536847d5a311a46de3915c
 CodeEditor:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/CodeEditor
   repo_url: https://github.com/wikimedia/mediawiki-extensions-CodeEditor
-  commit: 3f6310218e1f9b7caaa7735ebdbc23ef3ff53924
+  commit: 202a19cb9aba98423b007b3acb5b928d249921f7
 CodeMirror:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/CodeMirror
   repo_url: https://github.com/wikimedia/mediawiki-extensions-CodeMirror
-  commit: 5acdbcf77bd48f918c8edd81e81158ca453e6ff8
+  commit: bbf667fd6bf7ba7395b6243f85018e2aa4920550
 CollapsibleVector:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/CollapsibleVector
   repo_url: https://github.com/wikimedia/mediawiki-extensions-CollapsibleVector
-  commit: 5ff7a5a19cc1fe36749eba072c6fe2b8631964b8
+  commit: 9307859040d5107367805c8b74bb1ef643f7b03c
 CologneBlue:
-  branch: REL1_43
+  branch: REL1_47
   path: skins/CologneBlue
   repo_url: https://github.com/wikimedia/mediawiki-skins-CologneBlue
-  commit: 8a701373d2779743599b4302253fd27b2f4274f0
+  commit: ec4e17e55c59945f2ec9b28e23021432a62592bb
 'Commentbox ':
-  branch: REL1_43
+  branch: REL1_47
   path: 'extensions/Commentbox '
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Commentbox
-  commit: fe2d10197381238bd42c5b107ad06139b2d2cbd5
+  commit: 7bdcc4c9c0ed23eaaa5717c7533b9cfdda285493
 CommonsMetadata:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/CommonsMetadata
   repo_url: https://github.com/wikimedia/mediawiki-extensions-CommonsMetadata
-  commit: d1e65c705cbb84905a7fa389ae35765d7144cb95
+  commit: d44eb87f93537b2b4180fe5a3745b73263735c86
 ConfirmEdit:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/ConfirmEdit
   repo_url: https://github.com/wikimedia/mediawiki-extensions-ConfirmEdit
-  commit: aeab4e98782a2965b95e6f81c2899f9d8b6ce998
+  commit: 430d46fc37ac3a5b15c7872275392cf9cdfa7fa1
 ContactPage:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/ContactPage
   repo_url: https://github.com/wikimedia/mediawiki-extensions-ContactPage
-  commit: 0583110d0aea59a90e3ab10d72cdc48610c98bb5
+  commit: f155ca4f0f1fc7946821737f78cc2f5d248092fe
 ContributionScores:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/ContributionScores
   repo_url: https://github.com/wikimedia/mediawiki-extensions-ContributionScores
-  commit: 0ab4bbeef49913260c4892b7260f6f35a96aa775
+  commit: c5a8488247b9d8b0246ed3c1a924c0a4d2c7ecd2
 Cosmos:
-  branch: REL1_43
+  branch: REL1_47
   path: skins/Cosmos
   repo_url: https://github.com/wikimedia/mediawiki-skins-Cosmos
-  commit: 8afb067441476ccdc762a78539f0471c78553746
+  commit: 8b1bcfce7dab3a725881857523efd0e49b09e08f
 CountDownClock:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/CountDownClock
   repo_url: https://github.com/wikimedia/mediawiki-extensions-CountDownClock
-  commit: fe0d0ba60df13ce30fedcf219e9401c72dae7ea9
+  commit: 8b1538a5d7db5a28b297a03fd8661cb0a6a8d947
 CreatePage:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/CreatePage
   repo_url: https://github.com/wikimedia/mediawiki-extensions-CreatePage
-  commit: e60e59238a958131ad2716cd0700743bb056d6b9
+  commit: cc13a6ce3fc09f8be1505e6b7b91247ba72b2e22
 CreatePageUw:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/CreatePageUw
   repo_url: https://github.com/wikimedia/mediawiki-extensions-CreatePageUw
-  commit: cc4aea32d0f200460f7e762a417720efe41f8087
+  commit: 115a8be945f012f2bbc2def855a7aa0443bfa790
 CreateRedirect:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/CreateRedirect
   repo_url: https://github.com/wikimedia/mediawiki-extensions-CreateRedirect
-  commit: 0ba5519a53b1eeca41fcd326266e22c807f1f47a
+  commit: 49996609374a4dbe410e7da309ebb3a6e6f77891
 CreatedPagesList:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/CreatedPagesList
   repo_url: https://github.com/wikimedia/mediawiki-extensions-CreatedPagesList
-  commit: a2b2da0f239bd4e1521cbc01fc0bb804ecff6916
+  commit: 33b8108da922c2fa3e7b6075f216803878c61dca
 DPLForum:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/DPLForum
   repo_url: https://github.com/wikimedia/mediawiki-extensions-DPLForum
-  commit: dbdd6ae89c7da916f3e3dbd400c7e0e506fbf343
+  commit: a641d768fd006fbd5b388f29ee3e262e532d0510
 DarkMode:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/DarkMode
   repo_url: https://github.com/wikimedia/mediawiki-extensions-DarkMode
-  commit: 47c218729e3ed4676078ec451649639578d224e1
+  commit: ce248f76bc67eb1305b0e7e6248d702793298dcf
 DataDump:
   branch: main
   path: extensions/DataDump
   repo_url: https://github.com/miraheze/DataDump
   commit: 1ca2e1b659dec4a7d082503bd38b1f6e8ebbd67a
 DataTransfer:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/DataTransfer
   repo_url: https://github.com/wikimedia/mediawiki-extensions-DataTransfer
   composer: true
-  commit: 5fa5d05848f05e637ae6c8fdf6d3d4a7705ad0db
+  commit: 2eff8499507a06dd8f3b05ea5110c20771b543c4
 DeleteUserPages:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/DeleteUserPages
   repo_url: https://github.com/wikimedia/mediawiki-extensions-DeleteUserPages
-  commit: 69dda04418afa1e310f5693f27809c3d8139f518
+  commit: 6fd188a94661a2da2e182a57cec482c941dd490c
 Description2:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Description2
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Description2
-  commit: a725786ad6515a4e5df42068c84282ec9e6a9a30
+  commit: 324bcb7bfff28615564c82297b2c5819b47dfc64
 Disambiguator:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Disambiguator
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Disambiguator
-  commit: e227452a393dec2323aac3350abf6c4f53a537fd
+  commit: 5a81a50e4111364afe25adca7a3c8027b4e34467
 DiscussionTools:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/DiscussionTools
   repo_url: https://github.com/wikimedia/mediawiki-extensions-DiscussionTools
-  commit: 7798a06c15097708068808298a470c46b7263eee
+  commit: a4177fbcd84065340e5003c8e41c4a01af8201cd
 DismissableSiteNotice:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/DismissableSiteNotice
   repo_url: https://github.com/wikimedia/mediawiki-extensions-DismissableSiteNotice
-  commit: 2e5e521ec384ece67b4c4a10a87af1e6ddd2e292
+  commit: fb927bad230604a109305af4e592f45c115f1a8d
 DisplayTitle:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/DisplayTitle
   repo_url: https://github.com/wikimedia/mediawiki-extensions-DisplayTitle
-  commit: 71f6dfca8717c9c3ac72c18369ec7b6c06abd942
+  commit: bc70ce38b65da5e016d4bb87c7d49e2bc20852fc
 DummyFandoomMainpageTags:
   branch: master
   path: extensions/DummyFandoomMainpageTags
   repo_url: https://github.com/ciencia/mediawiki-extensions-DummyFandoomMainpageTags
   commit: 07b582c7ba6f947063add9edbde76962eb864cef
 DuskToDawn:
-  branch: REL1_43
+  branch: REL1_47
   path: skins/DuskToDawn
   repo_url: https://github.com/wikimedia/mediawiki-skins-DuskToDawn
-  commit: bab8ad1d18bf18ba46f27b59526e673895da3d70
+  commit: ddbe13b1bc3e3e7099016ef84008251c47209e86
 DynamicPageList:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/DynamicPageList
   repo_url: https://github.com/wikimedia/mediawiki-extensions-intersection
-  commit: 909788d44db3a20c64747280cade36de4bbbd77b
+  commit: ebe970b3b5f6f35e81e41d8c2eae274b46036ad7
 DynamicPageList3:
   branch: main
   path: extensions/DynamicPageList3
   repo_url: https://github.com/Universal-Omega/DynamicPageList3
   commit: d2e8e6caa1bc2468c83cf5087d2bbfd660484883
 DynamicSidebar:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/DynamicSidebar
   repo_url: https://github.com/wikimedia/mediawiki-extensions-DynamicSidebar
-  commit: 927d0150a87ac5c17916c5c7361815b96a7ad350
+  commit: 97fa61d53b090d97f7c65249adb6befbf982b7d6
 Echo:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Echo
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Echo
-  commit: 1427154661a9c6ec7b3aaa468a72a1543e5f72b2
+  commit: f09a4c1a9084c2babde3c1c37f44e84875eeaf84
 EditNotify:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/EditNotify
   repo_url: https://github.com/wikimedia/mediawiki-extensions-EditNotify
-  commit: ea4f689225d9a134ff75e494c3164d4af2d61ba4
+  commit: d68c5b457c074d07c4e11697d50c4cde917fcc5c
 EditSubpages:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/EditSubpages
   repo_url: https://github.com/wikimedia/mediawiki-extensions-EditSubpages
-  commit: 65c5bf3c22e84eef41a3624fbc90472d05f16322
+  commit: 232345c6fe2ea383d1e8f3ff3738bf5a66c0ebe6
 Editcount:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Editcount
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Editcount
-  commit: ae50e396d4c1db3e44c16bbd5efd7f83498b7cc5
+  commit: 00d19fe3ac97be85e1d532732c1c13c0f32fc0e9
 EmbedSpotify:
   branch: master
   path: extensions/EmbedSpotify
   repo_url: https://github.com/NessunKim/mediawiki-embed-spotify
   commit: 92dac92cabbd4c456cd8a76f70df63ff4acc012e
 FlaggedRevs:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/FlaggedRevs
   repo_url: https://github.com/wikimedia/mediawiki-extensions-FlaggedRevs
-  commit: f96079eca0380854f59feb19cbb91d88e5a4cb86
+  commit: c94df166f5cba92ad338cae4b56f61fa7d896271
 FlexDiagrams:
   branch: master
   path: extensions/FlexDiagrams
   repo_url: https://github.com/wikimedia/mediawiki-extensions-FlexDiagrams
   commit: 9a0925f623c4c4e851e50f70954d56e0075ce5e2
 Flow:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Flow
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Flow
   composer: true
-  commit: 1248f00360c92e4853f47c16d7d2a4e0169ba6fe
+  commit: 6f0a712720d40d528d60c81d0f725b329b3507ab
 FontAwesome:
   branch: master
   path: extensions/FontAwesome
   repo_url: https://github.com/ProfessionalWiki/FontAwesome
   commit: 10e1c9a04ed730460dbe6e99204b0ef10478e445
 ForcePreview:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/ForcePreview
   repo_url: https://github.com/wikimedia/mediawiki-extensions-ForcePreview
-  commit: ba9578f98158fc1d4fb95d7504deec04b55f4e52
+  commit: 29109f2c115cc53432960eef0356b650ab8ea602
 GTag:
   branch: master
   path: extensions/GTag
   repo_url: https://github.com/Telepedia/mediawiki-GTag
   commit: 59b403cd7bc7929a97f74859398d0076a5794d24
 Gadgets:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Gadgets
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Gadgets
-  commit: 33ab3531840602184ac49f6eb96adceefd221015
+  commit: 8d117b3c10cae270f1863f07380662676cf22946
 Gamepress:
-  branch: REL1_43
+  branch: REL1_47
   path: skins/Gamepress
   repo_url: https://github.com/wikimedia/mediawiki-skins-Gamepress
-  commit: d33755b5a091467079ac251b76b3a4557fcf1ac4
+  commit: d8da2ff3adebd7e64976186f75323a791b241460
 Genealogy:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Genealogy
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Genealogy
-  commit: c756b3ea4c576584fd6334b89e39f86205791d4d
+  commit: e9e990b9a96113831d881738aab6118b8039ceaf
 GeoCrumbs:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/GeoCrumbs
   repo_url: https://github.com/wikimedia/mediawiki-extensions-GeoCrumbs
-  commit: 9e2ae7cf8a738cb0be7b363a15074a8c5296f30f
+  commit: 6ce966e15bbeb2c5ee7dc07622cb490f532fd87c
 GeoData:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/GeoData
   repo_url: https://github.com/wikimedia/mediawiki-extensions-GeoData
-  commit: 0ea0aaccaf4bb1f8c0e7e4c6bfde8c0ad2eef390
+  commit: d0772ac905c35150aed60c3dd55d6856a2a4f030
 GeoGebra:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/GeoGebra
   repo_url: https://github.com/wikimedia/mediawiki-extensions-GeoGebra
-  commit: d52c51cc7e7f8008986d64fc3d6e89ba59cfe5e9
+  commit: bed21b831abfd996d30d808b26b7ed887e94b826
 GlobalBlocking:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/GlobalBlocking
   repo_url: https://github.com/wikimedia/mediawiki-extensions-GlobalBlocking
-  commit: 3a93d6a19214494b223f19afd00060aca8db1113
+  commit: bf0f88aea69647d10f57103461c7078af1054afc
 GlobalCssJs:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/GlobalCssJs
   repo_url: https://github.com/wikimedia/mediawiki-extensions-GlobalCssJs
-  commit: 19d6afad174e233e439b59576ec020bd0d913d24
+  commit: 137fc8cfe9df355f85974bae218cac69fa9febf7
 GlobalNewFiles:
   branch: main
   path: extensions/GlobalNewFiles
   repo_url: https://github.com/miraheze/GlobalNewFiles
   commit: 2fdd7ffa418bb095c6e828a740308304e9f51826
 GlobalPreferences:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/GlobalPreferences
   repo_url: https://github.com/wikimedia/mediawiki-extensions-GlobalPreferences
-  commit: 4ee5bba7bd058cd3ea5e14e98a757552013b7365
+  commit: 14e80db85f8356b49ff38d82afd2824b62c2ca00
 GlobalUsage:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/GlobalUsage
   repo_url: https://github.com/wikimedia/mediawiki-extensions-GlobalUsage
-  commit: a5950b012dc80208bfb9c9c68cfd3a93c14d32d8
+  commit: aef08bfe6b4bef3743ca9a2e32d04dc891563a91
 GlobalUserPage:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/GlobalUserPage
   repo_url: https://github.com/wikimedia/mediawiki-extensions-GlobalUserPage
-  commit: 9a84b8998e14a2a760660ae2105439518422c2f0
+  commit: f62e5a8b9763710df431a0cfd7d029391d733255
 GlobalWatchlist:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/GlobalWatchlist
   repo_url: https://github.com/wikimedia/mediawiki-extensions-GlobalWatchlist
-  commit: ea40a6df7181b27ecfe28054017348d8cafb05e6
+  commit: 9cba0734857f0afbc178cf358e59eaa4f47dfcab
 GroupsSidebar:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/GroupsSidebar
   repo_url: https://github.com/wikimedia/mediawiki-extensions-GroupsSidebar
-  commit: d273c92509b414c98bc6c774e6ae7cf376ca646a
+  commit: 9102cb15d475b73d54b0775d72873aab5c63728c
 GuidedTour:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/GuidedTour
   repo_url: https://github.com/wikimedia/mediawiki-extensions-GuidedTour
-  commit: 2dd900e4204c67c9ff48a0b2ab600492c224c60f
+  commit: 53827d0ee9c698bc8f47201aaae1ff7accce77f5
 HAWelcome:
   branch: master
   path: extensions/HAWelcome
   repo_url: https://github.com/wikimedia/mediawiki-extensions-HAWelcome
   commit: e3ecac7c822ad4527fde014b4a874e83e9e53bdb
 HasSomeColours:
-  branch: REL1_43
+  branch: REL1_47
   path: skins/HasSomeColours
   repo_url: https://github.com/wikimedia/mediawiki-skins-HasSomeColours
-  commit: 2452d9e7806ac0ee0db29d215634c9d50d541cff
+  commit: 84c1ae8d06051af75078a03f9f2a684468ad32be
 HeaderTabs:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/HeaderTabs
   repo_url: https://github.com/wikimedia/mediawiki-extensions-HeaderTabs
-  commit: 1e079a4a06110fb034ff90c3e3b7883f0d7905f6
+  commit: 217949b92755b9602bd126ba34cd242e0234a433
 HideSection:
   branch: master
   path: extensions/HideSection
@@ -490,138 +490,138 @@ HighlightLinksInCategory:
   repo_url: https://github.com/labster/HighlightLinksInCategory
   commit: 3731443ed698f228eb5c8ef5a4867ace7134c83a
 IPInfo:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/IPInfo
   repo_url: https://github.com/wikimedia/mediawiki-extensions-IPInfo
   composer: true
-  commit: 82f154a82a6568023a459c11d495b75ebcd8ae59
+  commit: e07d02840027a5b3a4a42cd09fb6d53c4a86237d
 ImageMap:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/ImageMap
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Imagemap
-  commit: 2c1e16e29f76bcf63b3ec7db5d26acff8434d714
+  commit: 0d53d368e39758cc0b81f7a59322373b61635537
 ImageRating:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/ImageRating
   repo_url: https://github.com/wikimedia/mediawiki-extensions-ImageRating
-  commit: 1f34fd66bd9e56259d84e0b295de035063392272
+  commit: 2ebfbd89da3f398972c57fe588ea8c7f808eddb8
 ImportDump:
   branch: main
   path: extensions/ImportDump
   repo_url: https://github.com/miraheze/ImportDump
   commit: 3cd98fe6caaf833fd66cda70e909a1d7c241bf63
 InputBox:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/InputBox
   repo_url: https://github.com/wikimedia/mediawiki-extensions-InputBox
-  commit: 832ca42cfc60a99e4c09d96e296b3fc3c87cbf98
+  commit: e21464f423686a14ce24a03711dcc7cfffd6ed72
 Interwiki:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Interwiki
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Interwiki
-  commit: 69ed0196e6745005ffc6c437cba034393591b804
+  commit: 8e9fcd8591fde8c87d4f93b7af1210159db87c64
 InterwikiSorting:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/InterwikiSorting
   repo_url: https://github.com/wikimedia/mediawiki-extensions-InterwikiSorting
-  commit: ee8881992c625bcbc64d0c50fb84b57167cb08fe
+  commit: 813c27aad3ff9c7c7b8e027df55a5e56fb2cd1df
 JSBreadCrumbs:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/JSBreadCrumbs
   repo_url: https://github.com/wikimedia/mediawiki-extensions-JSBreadCrumbs
-  commit: 50a7d44c2ad3148ca1f0dc728c61ee9f79980977
+  commit: 1a02caf7188014953dd939d9822401ba6b2ed80d
 JavascriptSlideshow:
   branch: master
   path: extensions/JavascriptSlideshow
   repo_url: https://gitlab.com/hydrawiki/extensions/javascriptslideshow
   commit: 62e5de29579e5764783641c6fd471f45d3770a05
 Josa:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Josa
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Josa
-  commit: 61a106c896b05d9799aa17f49c3655424afe5e1c
+  commit: 5189e9c246d79b42227179b717fefcb40c4dc2dd
 JsCalendar:
   branch: master
   path: extensions/JsCalendar
   repo_url: https://github.com/edwardspec/mediawiki-extension-JsCalendar
   commit: 2fb28fb6f569b47079845006cd5255f16d45c333
 JsonConfig:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/JsonConfig
   repo_url: https://github.com/wikimedia/mediawiki-extensions-JsonConfig
-  commit: e094b361cd65128128620f5d5f8547af96921500
+  commit: 9336bfe4b3c531141571a9964d7b36cc0402b156
 Kartographer:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Kartographer
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Kartographer
   composer: true
-  commit: eb057deba90a50b863856f8e73a280bd8fd4146e
+  commit: 2dd1462a388db01260535cd3f6405374040add33
 LabeledSectionTransclusion:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/LabeledSectionTransclusion
   repo_url: https://github.com/wikimedia/mediawiki-extensions-LabeledSectionTransclusion
-  commit: 342762388c29af3cdd2f7c4111c857747be503fc
+  commit: 6d1cb8dc274b4c33229697316cf27034b1ebeea5
 LanguageSelector:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/LanguageSelector
   repo_url: https://github.com/wikimedia/mediawiki-extensions-LanguageSelector
-  commit: 37cda4c79d6026fbf1ea06a611d521123f491db9
+  commit: d538f2fed442c3b2412f028e283c365efd17bd86
 LastModified:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/LastModified
   repo_url: https://github.com/wikimedia/mediawiki-extensions-LastModified
-  commit: 60054fffc846fcca16a5acc5e200049a958979aa
+  commit: 52c5f36ba68114e8847c7443b7e755334beab810
 Lingo:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Lingo
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Lingo
   composer: true
-  commit: 8dc7ea9a093d571f7c1318609334e3b0ac5e5dce
+  commit: b5bf6a9a124f9eaf563edb81ccd8cd955b9bee80
 LinkSuggest:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/LinkSuggest
   repo_url: https://github.com/wikimedia/mediawiki-extensions-LinkSuggest
-  commit: 49e76d5525ddf538a23b3633f7490a03f5d035e9
+  commit: 1fb190e64fe1e59289ddb2e4a1d93894e752fe50
 LinkTarget:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/LinkTarget
   repo_url: https://github.com/wikimedia/mediawiki-extensions-LinkTarget
-  commit: ed444dee248f39a8b3a2bdd7ef24f66cbdd51706
+  commit: 477fb237ef764cdba24460b76932207624b14fd5
 LinkTitles:
   branch: main
   path: extensions/LinkTitles
   repo_url: https://github.com/bovender/LinkTitles
   commit: ae53d01c1f2432f4c2c381c98baa49db064b8ab5
 Linter:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Linter
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Linter
-  commit: c175a3c9ce2972bf8ed14da54ee096b362a5e242
+  commit: d34a7770a8e5bc2f05b50ad215735bce048170be
 LockAuthor:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/LockAuthor
   repo_url: https://github.com/wikimedia/mediawiki-extensions-LockAuthor
-  commit: 1f6301a44f52f6af9dab37ca4f0d938d95ff34ac
+  commit: f4757dcea0bdd5a84452d90322fff35ba47dc61f
 LoginNotify:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/LoginNotify
   repo_url: https://github.com/wikimedia/mediawiki-extensions-LoginNotify
-  commit: aa930c2b0b6a4c137bc12aabe6c90b3d32f8a597
+  commit: 86cd1cb79107feeb4ba3f5663eafce07f8ce0d7f
 LogoFunctions:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/LogoFunctions
   repo_url: https://github.com/wikimedia/mediawiki-extensions-LogoFunctions
-  commit: 976d682f41fbcd8cf1cb8defeb5537fabcff10e0
+  commit: 4d9ecad648f44170342fdec64616cae5f2e8ce8c
 Loops:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Loops
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Loops
-  commit: 553b8941165126585cee40500878b736b12b71ce
+  commit: 53b20b07b3fe99725922aa15b52b6206b53af471
 MagicNoCache:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/MagicNoCache
   repo_url: https://github.com/wikimedia/mediawiki-extensions-MagicNoCache
-  commit: c049094961856482ca2f2182ebf4b8f463466dea
+  commit: a929e52a02133bf83d4e949c94234bc3f4c36654
 Maps:
   branch: master
   path: extensions/Maps
@@ -629,55 +629,55 @@ Maps:
   composer: true
   commit: 501a06f502670ad6ad37f0d402c5757f4e2d4ab2
 Mask:
-  branch: REL1_43
+  branch: REL1_47
   path: skins/Mask
   repo_url: https://github.com/wikimedia/mediawiki-skins-Mask
-  commit: cc31be222a845adafddfa7d576419416d7952b58
+  commit: 1149060950adf89749321199cb7269aad4e355e7
 MassEditRegex:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/MassEditRegex
   repo_url: https://github.com/wikimedia/mediawiki-extensions-MassEditRegex
-  commit: 93fbf2e72d07f14baa40f5c28b06230a325df8e1
+  commit: 370f6bae8f8576908eb1595d52a14d3d54e8a8bb
 MassMessage:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/MassMessage
   repo_url: https://github.com/wikimedia/mediawiki-extensions-MassMessage
-  commit: c782c57b199a68344f213185427d5e2ccabb1fad
+  commit: 234270d594e124d70d54b7d503cfc1853bfa8c09
 Math:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Math
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Math
-  commit: 7f5cd1a4800f8b9a0ecd16de3175e5fdf83f4f03
+  commit: 0d7de53e786b568ea4b83f74357b3ef8837a42f5
 Metrolook:
-  branch: REL1_43
+  branch: REL1_47
   path: skins/Metrolook
   repo_url: https://github.com/wikimedia/mediawiki-skins-Metrolook
-  commit: 6923d6bd9150475c18accb5cac37f31e27f47156
+  commit: 576bbdf1808145176bd197cd1211e6aa091f984a
 MigrateUserAccount:
   branch: main
   path: extensions/MigrateUserAccount
   repo_url: https://github.com/weirdgloop/mediawiki-extensions-MigrateUserAccount.git
   commit: 40bcb9cf159159327901aaefff0175e47a182cd7
 MinervaNeue:
-  branch: REL1_43
+  branch: REL1_47
   path: skins/MinervaNeue
   repo_url: https://github.com/wikimedia/mediawiki-skins-MinervaNeue
-  commit: 19fe3c32a57c2a6137d4597b2f09f93da56278df
+  commit: fee4e6b7b5e0bb2614df60f926e384ee544b11b0
 Mirage:
-  branch: REL1_43
+  branch: REL1_47
   path: skins/Mirage
   repo_url: https://github.com/wikimedia/mediawiki-skins-Mirage
-  commit: 198c744a627f589839072ad8a23dcd55ece7189a
+  commit: 745879e1f651216f84f1654575a60d8b0d349ba1
 MobileDetect:
   branch: master
   path: extensions/MobileDetect
   repo_url: https://github.com/wikimedia/mediawiki-extensions-MobileDetect
   commit: 0b11a72cca254b904e53ca7f1581ac60059cda1c
 MobileFrontend:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/MobileFrontend
-  repo_url: https://github.com/Telepedia/mediawiki-extensions-MobileFrontend
-  commit: 0d5cbd2be61aae924b42e402f2419abd67734b55
+  repo_url: https://github.com/wikimedia/mediawiki-extensions-MobileFrontend
+  commit: 35a2384a3725709c017acc45b6f4eebcaa3f9d8e
 MobileTabsPlugin:
   branch: master
   path: extensions/MobileTabsPlugin
@@ -689,107 +689,107 @@ Moderation:
   repo_url: https://github.com/edwardspec/mediawiki-moderation
   commit: cf6a3438525ba9712e561ad3e09e827e106e9bc7
 Modern:
-  branch: REL1_43
+  branch: REL1_47
   path: skins/Modern
   repo_url: https://github.com/wikimedia/mediawiki-skins-Modern
-  commit: c60f16ba686753454843ff8e03fcd29ca3576311
+  commit: 51b9634ffdcb21b125a62bc31f042c7c69e5125c
 Monaco:
   branch: main
   path: skins/Monaco
   repo_url: https://github.com/Universal-Omega/Monaco
   commit: 623ffe627091386129abbb7d2b3a81ebf408aa8a
 MonoBook:
-  branch: REL1_43
+  branch: REL1_47
   path: skins/MonoBook
   repo_url: https://github.com/wikimedia/mediawiki-skins-MonoBook
-  commit: 028da63c7310f46a22927facf934333b135aa371
+  commit: d4a57f1c4dd8c3278db9e92df590e09eaff0edbd
 MsCatSelect:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/MsCatSelect
   repo_url: https://github.com/wikimedia/mediawiki-extensions-MsCatSelect
-  commit: 5b7af3831bcb137f76e1588d03709c6fd0d64b85
+  commit: 54d6916eca222c6b3b7ed2ab5e8d1f2e1b37eef0
 MsLinks:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/MsLinks
   repo_url: https://github.com/wikimedia/mediawiki-extensions-MsLinks
-  commit: 13ddc4e49f419b1e8dee29ca71ae708c11a76aa0
+  commit: 1872f9ae38205c8b5efa1347788d13d4fd584e18
 MsUpload:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/MsUpload
   repo_url: https://github.com/wikimedia/mediawiki-extensions-MsUpload
-  commit: 532b700311ab7768c2567d6024dec165ddf780f2
+  commit: 93abd6ee2a6d532fafbfcbe4084021e1da54bf46
 MultiBoilerplate:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/MultiBoilerplate
   repo_url: https://github.com/wikimedia/mediawiki-extensions-MultiBoilerplate
-  commit: 0bf53cfca3af78a9cca04ad2190238a431ee385b
+  commit: 2834e450f02eb58d4027a0e4214b0045c32ffea8
 MultiPurge:
   branch: master
   path: extensions/MultiPurge
   repo_url: https://github.com/octfx/mediawiki-extensions-MultiPurge
   commit: 09f4457ba6302c950a5503541b97732a287ac8df
 MultimediaViewer:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/MultimediaViewer
   repo_url: https://github.com/wikimedia/mediawiki-extensions-MultimediaViewer
-  commit: 676322e29de3e21981f23c90f02475a2d02d407e
+  commit: 72800da15b1d32b65025d5f09d59261c9f1f2071
 MyVariables:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/MyVariables
   repo_url: https://github.com/wikimedia/mediawiki-extensions-MyVariables
-  commit: f25f13d6a2b8c6756a88ac20f3dea04fa69148da
+  commit: 150419d5dee7ba44130cd58a04f15b2afbe937a3
 NativeSvgHandler:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/NativeSvgHandler
   repo_url: https://github.com/wikimedia/mediawiki-extensions-NativeSvgHandler
-  commit: 14f6b4b059f3064ec308fd33f79653d99a04cb8e
+  commit: 896655d788a0562a8fcc09ebbcd0519575c854e3
 NewUserMessage:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/NewUserMessage
   repo_url: https://github.com/wikimedia/mediawiki-extensions-NewUserMessage
-  commit: a614632078d4be67c2d46a014b75b4158d232c9e
+  commit: 9e1c0e0791677a19c8063e4a1eb55cbc2f14e34c
 NewUserNotif:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/NewUserNotif
   repo_url: https://github.com/wikimedia/mediawiki-extensions-NewUserNotif
-  commit: 20ebcecfd60df1cc3fef4d660b1e47dc36aa1aed
+  commit: bd0eb9f46f4c53dbb093f0af5171eb972a9fa04b
 NewestPages:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/NewestPages
   repo_url: https://github.com/wikimedia/mediawiki-extensions-NewestPages
-  commit: 44e7cda1683b2857d1122b42eb4186819ee40d1d
+  commit: 38fb8787165cc93bf5d658777d0f8eaae31f61da
 NoTitle:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/NoTitle
   repo_url: https://github.com/wikimedia/mediawiki-extensions-NoTitle
-  commit: 8517fe95f93d240cace05296a7675d454a1b79eb
+  commit: 21cfded66e54c1bdd9d55d190b77707c1a349c27
 Nuke:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Nuke
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Nuke
-  commit: f0abe730c25537ab746f43b64b66c8a267b332f2
+  commit: 3a717a6dabfc16b98af776e4dfda585132a8ed7b
 NukeDPL:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/NukeDPL
   repo_url: https://github.com/wikimedia/mediawiki-extensions-NukeDPL
-  commit: 7c24a158b189312f0ef099c663862423f0481b4d
+  commit: adede4e5c2a4d739de5fe302a44c11ea3f435eaf
 OATHAuth:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/OATHAuth
   repo_url: https://github.com/wikimedia/mediawiki-extensions-OATHAuth
   composer: true
-  commit: 6c4d3995521d221e875354796aada93edb38003b
+  commit: cabb28c369753c6b582b92fc24df082a888bf764
 OAuth:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/OAuth
-  repo_url: https://github.com/Telepedia/mediawiki-extensions-OAuth
+  repo_url: https://github.com/wikimedia/mediawiki-extensions-OAuth
   composer: true
-  commit: 2916e1e57f9c56c9a0cc8703979690f33d58b4f0
+  commit: dbe912c0c0ef040a0932a97c5d160a3ffd6c22e0
 OpenGraphMeta:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/OpenGraphMeta
   repo_url: https://github.com/wikimedia/mediawiki-extensions-OpenGraphMeta
-  commit: 2e67bfe07dda5c4b920747ad829c37011e3b4ad9
+  commit: b6dd563d9a3342068fc88d4792ccd1a51bcd4771
 PDFEmbed:
   branch: main
   path: extensions/PDFEmbed
@@ -801,15 +801,15 @@ PageForms:
   repo_url: https://github.com/wikimedia/mediawiki-extensions-PageForms
   commit: 7326fc64634f995ec704444dd6c4ead48fb062b9
 PageImages:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/PageImages
   repo_url: https://github.com/wikimedia/mediawiki-extensions-PageImages
-  commit: faa2f5e807402971f5d0dc2c50e714fe719cb98a
+  commit: 55ade9115c1b3ca31844b331373e1ec1d3011c63
 PageNotice:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/PageNotice
   repo_url: https://github.com/wikimedia/mediawiki-extensions-PageNotice
-  commit: b5e0458f4fb53fa731adb8dec09dccaeda998b46
+  commit: 946def1f3a758f52f9da7af32f82016f2a1bc4de
 PageProperties:
   branch: master
   path: extensions/PageProperties
@@ -822,140 +822,140 @@ PageSchemas:
   repo_url: https://github.com/wikimedia/mediawiki-extensions-PageSchemas
   commit: fa8b7845c01383aa4379252d1f7f3376450e0f04
 PageTriage:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/PageTriage
   repo_url: https://github.com/wikimedia/mediawiki-extensions-PageTriage
-  commit: e1223b1082debe131c812f0a569a60a811382788
+  commit: d0b4c4e0bcfd6ddadb8bc20a0ef4d85cf2dcbe03
 ParserFunctions:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/ParserFunctions
   repo_url: https://github.com/wikimedia/mediawiki-extensions-ParserFunctions
-  commit: fb4e9d66a9992a3b974bb3361bed6d1c6d716b6d
+  commit: bfb64d79cd3d8563c5c4fc55d9570ddf00d34697
 PdfHandler:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/PdfHandler
   repo_url: https://github.com/wikimedia/mediawiki-extensions-PdfHandler
-  commit: 958af7538e82d99c9ffbcf36c8e356a15140b652
+  commit: 41c613d7058323ee494d16f2c8431ac92e65d364
 PipeEscape:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/PipeEscape
   repo_url: https://github.com/wikimedia/mediawiki-extensions-PipeEscape
-  commit: 9bbb13bdfaf71416ce7df03fc5fd126407351c8a
+  commit: 7ff3cc138d27dd8921a5a9a598a6662af6aa84b8
 Pivot:
   branch: master
   path: skins/Pivot
   repo_url: https://github.com/wikimedia/mediawiki-skins-Pivot
   commit: 03e6ae356efb4301e7fc7cc5a7bc6eed7cbd11f9
 Poem:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Poem
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Poem
-  commit: 39df7a94e6b1591395df47523df8170d47ca8503
+  commit: be29560081e95e81af7db63966d68bdc6f39b960
 PollNY:
   branch: master
   path: extensions/PollNY
   repo_url: https://github.com/wikimedia/mediawiki-extensions-PollNY
   commit: 771418756b3f79c84b5bb428be56e01378fed9ac
 Popups:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Popups
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Popups
-  commit: 13157a7d24a95572c66c2bddf9bf04ea7398525d
+  commit: b87164180f754900ee257d32db3ea0c044afe285
 PortableInfobox:
   branch: main
   path: extensions/PortableInfobox
   repo_url: https://github.com/Universal-Omega/PortableInfobox
   commit: 60c09a75d023eac1da3a63945d0a4a9678fc86db
 ProofreadPage:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/ProofreadPage
   repo_url: https://github.com/wikimedia/mediawiki-extensions-ProofreadPage
-  commit: 8ea3b8352a1bb98f8eaf5a3f8ab72c2a14f3da87
+  commit: 47c6d58df1af3e6c6b6b7d6e70706c722dc042f9
 ProtectSite:
   branch: master
   path: extensions/ProtectSite
   repo_url: https://github.com/wikimedia/mediawiki-extensions-ProtectSite
   commit: 6d5f3dec963dea9850419445a83389255b349b7a
 ProtectionIndicator:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/ProtectionIndicator
   repo_url: https://github.com/wikimedia/mediawiki-extensions-ProtectionIndicator
-  commit: d0cb339f801365b78bfb3c712e22f8f3df389776
+  commit: bcbcd6d34abd7ff2cd515e2c08c5c2610574a52e
 Purge:
   branch: master
   path: extensions/Purge
   repo_url: https://github.com/NekoCharm01/mediawiki-extensions-Purge
   commit: 4d162fe732a971d21cd9d3d67593c86c23a505d3
 Quiz:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Quiz
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Quiz
-  commit: 0aac8bd173118e132ef4aa83a16b6e955d1d39e0
+  commit: 57f470f79f451b8e530ecd169b64cd1eef9e76a3
 RSS:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/RSS
   repo_url: https://github.com/wikimedia/mediawiki-extensions-RSS
-  commit: 2dceedeb01cbe6aaf39f22a630ce542f1de617cc
+  commit: c78af3c5e7d74a040809772aa376ade13b2849b7
 RandomGameUnit:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/RandomGameUnit
   repo_url: https://github.com/wikimedia/mediawiki-extensions-RandomGameUnit
-  commit: 52f6fb61b6568baa940456f5e4b99c8aa7b0ffe9
+  commit: 6e857b6770293c9c02aec34481819dd432a8d486
 RandomImage:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/RandomImage
   repo_url: https://github.com/wikimedia/mediawiki-extensions-RandomImage
-  commit: 7490d2c3f7d0e28dd186343bde41b9007f68bbd3
+  commit: f3e5e513b6163e6a82994c960b5eb3e4e7874200
 RandomSelection:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/RandomSelection
   repo_url: https://github.com/wikimedia/mediawiki-extensions-RandomSelection
-  commit: 0165b6740f5e46394a6e3b4ba01281d712b2c13f
+  commit: a7d56e117bd50996dbbba518d48aad4aef60f815
 RatePage:
   branch: master
   path: extensions/RatePage
   repo_url: https://gitlab.com/nonsensopedia/extensions/ratepage
   commit: 36bd809e02c3a197e74ed77d69bd60a1c6f682ef
 Refreshed:
-  branch: REL1_43
+  branch: REL1_47
   path: skins/Refreshed
   repo_url: https://github.com/wikimedia/mediawiki-skins-Refreshed
-  commit: 0d0c6d6f49b7103347ce61ad977e0db644f5d1a8
+  commit: 25ad5bddb2ef7250b1fb18d6dbeda7a8836660f3
 RegexFunctions:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/RegexFunctions
   repo_url: https://github.com/wikimedia/mediawiki-extensions-RegexFunctions
-  commit: d47547662185c337880cbdea8776c12a58f9a8e5
+  commit: e55aa112493d46ba54a33c1f95c510cfc7201cc9
 RemoveRedlinks:
   branch: master
   path: extensions/RemoveRedlinks
   repo_url: https://github.com/marohh/mediawikiRemoveRedlinks
   commit: ce1e293c434bdacb823c5b0f6d851f0571dc8bcb
 RevisionSlider:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/RevisionSlider
   repo_url: https://github.com/wikimedia/mediawiki-extensions-RevisionSlider
-  commit: e7fb7effdeca9c720dc7447392a8cdb7c664eaa7
+  commit: 54e21d879deefb04c3c39275d3e22d7e07385454
 RightFunctions:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/RightFunctions
   repo_url: https://github.com/wikimedia/mediawiki-extensions-RightFunctions
-  commit: 67aca8dbf7c1e65670ffcd5bcc99b7d20d3326ce
+  commit: 0855c288e5570dc9f54a1109abca89a4b14e4eeb
 SandboxLink:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/SandboxLink
   repo_url: https://github.com/wikimedia/mediawiki-extensions-SandboxLink
-  commit: 06e09f79b12f0e42079a0822587a9be4e6c5fb60
+  commit: 81c8a9e94122c2be349a10924bceb061cdb4ada3
 Score:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Score
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Score
-  commit: 7943a1ef6b300c9d5b407bd24405450f18433126
+  commit: 7dfee00ece286f39617282540302c080a45d34a6
 Scribunto:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Scribunto
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Scribunto
-  commit: 4e4e854dff14f0cc6834db64860c30c82c1081f5
+  commit: 149538ea4dd63938991c1083d3dae8f864fcab8c
 SearchLogger:
   branch: master
   path: extensions/SearchLogger
@@ -967,65 +967,65 @@ ShortDescription:
   repo_url: https://github.com/StarCitizenTools/mediawiki-extensions-ShortDescription
   commit: 8d348a84a2e337b777525daeea2ff01707785171
 SimpleChanges:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/SimpleChanges
   repo_url: https://github.com/wikimedia/mediawiki-extensions-SimpleChanges
-  commit: cc10113391eea5a3fc922dc3431cd4e5c1538a67
+  commit: c2dd893ac545fa0f43c45e697e68bb1df9a1adc9
 SimpleTooltip:
   branch: main
   path: extensions/SimpleTooltip
   repo_url: https://github.com/Universal-Omega/SimpleTooltip
   commit: 0b2a54358256a634557afae38673b04cd322a0e7
 SkinPerPage:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/SkinPerPage
   repo_url: https://github.com/wikimedia/mediawiki-extensions-SkinPerPage
-  commit: 61640089c99406e1a88875d58233cb5a16aeae80
+  commit: 1e13e8eb046ed87f42644a1478fd0e1eaf358bfa
 SoftRedirector:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/SoftRedirector
   repo_url: https://github.com/wikimedia/mediawiki-extensions-SoftRedirector
-  commit: 2ffa52fe40fe39841c1c7800375504ea850e7a54
+  commit: 078e5fc96b38c4047acfe3660553b8586343c20c
 SpamBlacklist:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/SpamBlacklist
   repo_url: https://github.com/wikimedia/mediawiki-extensions-SpamBlacklist
-  commit: 0808d15032de95f515fb8b8a9d6a3e7b74d98b6c
+  commit: 7f0abd42611af5baee59c53fcce77d76f95d3bb3
 Spoilers:
   branch: master
   path: extensions/Spoilers
   repo_url: https://github.com/Telshin/Spoilers
   commit: ba4cebf30350bb94c64d466adf8125c7b675501f
 StopForumSpam:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/StopForumSpam
   repo_url: https://github.com/wikimedia/mediawiki-extensions-StopForumSpam
-  commit: f49be7139faa89f074e89d087fac88eff3a6d859
+  commit: c1b4b15fd58647029acb4adc4e7559648dda326e
 SubPageList3:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/SubPageList3
   repo_url: https://github.com/wikimedia/mediawiki-extensions-SubPageList3
-  commit: 2107cb62a045e4e44039ff49d8526a474cce12e7
+  commit: d77220647d87226175bff9cf3617a35eb9c54e0a
 SubpageFun:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/SubpageFun
   repo_url: https://github.com/wikimedia/mediawiki-extensions-SubpageFun
-  commit: 801fd32a392d1d774cc6e19af13b030655a41927
+  commit: 5c4539427c29e627f16a18ac3f3290accf24b05f
 SyntaxHighlight_GeSHi:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/SyntaxHighlight_GeSHi
   repo_url: https://github.com/wikimedia/mediawiki-extensions-SyntaxHighlight_GeSHi
-  commit: 4727808cab52d8ee7fd4e5436b4be7db2bec6d15
+  commit: ee25d99fc8e6168dd682d68bfefa2d756a285fa8
 TabberNeue:
   branch: main
   path: extensions/TabberNeue
   repo_url: https://github.com/StarCitizenTools/mediawiki-extensions-TabberNeue
   commit: d3d6fd1ba91192d3181ea28cd9412d43f6b7486d
 Tabs:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Tabs
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Tabs
-  commit: 66c5d69cc7e2507e3aafa6ac9f545be737305b5c
+  commit: 142257c7c9becfbfc41914f18c1c1718f41d78ae
 TelepediaAds:
   branch: main
   path: extensions/TelepediaAds
@@ -1041,93 +1041,93 @@ TelepediaMagic:
   private: true
   commit: a2cab74355264bc3f4915ccac696691ba33d5271
 TemplateData:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/TemplateData
   repo_url: https://github.com/wikimedia/mediawiki-extensions-TemplateData
-  commit: 3930b2e9ff0a4d600bfe4589b1f3d0a933b0c305
+  commit: a0eede108962ef1dfe7c5028b201851efc2baf4f
 TemplateSandbox:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/TemplateSandbox
   repo_url: https://github.com/wikimedia/mediawiki-extensions-TemplateSandbox
-  commit: 25b02c368e373333f87fc6a394076e103da63635
+  commit: 5bf877566fdb46d74aae008dfe88b875ab53c755
 TemplateStyles:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/TemplateStyles
   repo_url: https://github.com/wikimedia/mediawiki-extensions-TemplateStyles
   composer: true
-  commit: a9f89da517e8d86b0d13fe37f5476a24e84ff7df
+  commit: 1ed8fa879aba1cf3539c5059e0d1f6c4f1d3b6f0
 TemplateStylesExtender:
   branch: master
   path: extensions/TemplateStylesExtender
   repo_url: https://github.com/octfx/mediawiki-extensions-TemplateStylesExtender
   commit: 3fe48353290c0d64fa5f172970dc0844a0c2be9e
 TemplateWizard:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/TemplateWizard
   repo_url: https://github.com/wikimedia/mediawiki-extensions-TemplateWizard
-  commit: 20830191ad93091983fb0fdb772b890e90e5714e
+  commit: 5f916b43233fc680f0db5f87523c1f1c77f75e2c
 TextExtracts:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/TextExtracts
   repo_url: https://github.com/wikimedia/mediawiki-extensions-TextExtracts
-  commit: 99ec78c226a829d2608f60979b9484f27bcaa3fc
+  commit: 7c881f06355cf2262b57f0099b0ba9d4aa00872c
 Thanks:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Thanks
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Thanks
-  commit: 94c6a98f4248b71b52e4fef7a1b9f04d7e56cc33
+  commit: 5691d762d0501e9f74086147371241d3e451d794
 Theme:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Theme
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Theme
-  commit: f4d0023ec6e0fcbfa19f8b17cc99576889bb20ca
+  commit: 5a319bd8b67b8be28a4929717281c153f5a8a132
 TimedMediaHandler:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/TimedMediaHandler
   repo_url: https://github.com/wikimedia/mediawiki-extensions-TimedMediaHandler
   composer: true
-  commit: 734ac6b8de9e84d87666a7659a1eef785821ee62
+  commit: dd698afcdbefe1f15581870ddbcca5ae02a9f887
 Timeless:
-  branch: REL1_43
+  branch: REL1_47
   path: skins/Timeless
   repo_url: https://github.com/wikimedia/mediawiki-skins-Timeless
-  commit: 88adcc01b4eaf1897abe79e35dcdcb15120fd3b3
+  commit: f625501bbdb3d6de8ff933e5ec0b8b057176c1d7
 Timeline:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Timeline
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Timeline
-  commit: 224acf52aa98f3e931d47dd9f815436654281f49
+  commit: cc702d4a9fe6bf93206f649e58ce1d7abd78221d
 TitleBlacklist:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/TitleBlacklist
   repo_url: https://github.com/wikimedia/mediawiki-extensions-TitleBlacklist
-  commit: 17447242ade3815c3db574f51bc7ea2a10abc296
+  commit: 73d9ba19c8869b9435141b1e10ec0173e5ac959b
 TitleKey:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/TitleKey
   repo_url: https://github.com/wikimedia/mediawiki-extensions-TitleKey
-  commit: cda8741bb55af1e86c2c5fa7ec4ed6ed3be6c136
+  commit: fe9a7a5567003c16a3ea61d1e4c9f322ebcb443c
 TocTree:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/TocTree
   repo_url: https://github.com/wikimedia/mediawiki-extensions-TocTree
-  commit: 057e2dd3d7fdc6497d6ebd0e30877a22aee179f8
+  commit: e1bda0d2a3e7f5a8ab50c5c4992eb5ae30339e5a
 TorBlock:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/TorBlock
   repo_url: https://github.com/wikimedia/mediawiki-extensions-TorBlock
-  commit: 50ffb90f5594c6899c24bdcef69011a186ef0eeb
+  commit: a4136071058388209b8b377a11fbe8958affaba1
 Translate:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Translate
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Translate
   composer: true
-  commit: 184cad37a525654816c078aa085a1bce0d57e231
+  commit: 0ef99f34590cb129c116b92e52d57814a15ee5e7
 TranslationNotifications:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/TranslationNotifications
   repo_url: https://github.com/wikimedia/mediawiki-extensions-TranslationNotifications
-  commit: bd12d07ffa3b58983fd7fd4f62dbb3271ed97c2f
+  commit: 6db6d1bcfa2389cd6e262a0bf0986e82c95ad073
 TreeAndMenu:
   branch: master
   path: extensions/TreeAndMenu
@@ -1139,96 +1139,96 @@ TwitterTag:
   repo_url: https://github.com/wikimedia/mediawiki-extensions-TwitterTag
   commit: 6917fd658cee88b15207b5824082c5ab7e7a8151
 TwoColConflict:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/TwoColConflict
   repo_url: https://github.com/wikimedia/mediawiki-extensions-TwoColConflict
-  commit: a36e0456a7e38b61051e96b9f2eb72c440d10d48
+  commit: 9be64140f75ff9b93dfb472d1c8fb34e9642210b
 UniversalLanguageSelector:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/UniversalLanguageSelector
   repo_url: https://github.com/wikimedia/mediawiki-extensions-UniversalLanguageSelector
-  commit: 1096300de457e5d1d967ace44cee9ea9231f9d70
+  commit: 22f50c4c995168d41fdb8b6ab69db8b7cd51f608
 UploadWizard:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/UploadWizard
   repo_url: https://github.com/wikimedia/mediawiki-extensions-UploadWizard
-  commit: f62cbe7060722580acfebc4edccc7420ac11253f
+  commit: b86ceb90fa76992f354104c4cfc4f1e67ce67a87
 UploadsLink:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/UploadsLink
   repo_url: https://github.com/wikimedia/mediawiki-extensions-UploadsLink
-  commit: 0da8373c3fb6bf45eed7679692b0839cba0aae33
+  commit: 6bb69a8c2f5525b6b9bd9845e74c1fc053326a92
 UrlGetParameters:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/UrlGetParameters
   repo_url: https://github.com/wikimedia/mediawiki-extensions-UrlGetParameters
-  commit: 9341c3a3af03b81cd12cae14eb7e8cfc67bc21a7
+  commit: 13bbcc2534c007875116822ff55b60791232a31a
 UserFunctions:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/UserFunctions
   repo_url: https://github.com/wikimedia/mediawiki-extensions-UserFunctions
-  commit: d40064841f240b60e008489053f7a171534f1550
+  commit: d02ed6271dd3ca47a359e253bd19514c0bde8905
 UserPageEditProtection:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/UserPageEditProtection
   repo_url: https://github.com/wikimedia/mediawiki-extensions-UserPageEditProtection
-  commit: be638e4db291cd933192f2732f2cbe2eb92d6e09
+  commit: 84fe8054452ef779bc183a9ee12e1e770e203990
 VEForAll:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/VEForAll
   repo_url: https://github.com/wikimedia/mediawiki-extensions-VEForAll
-  commit: 4ee7994d3708ba5fd43f6830cd85e46a7463cd3f
+  commit: d61222aacd4e56bc97de79d64820993e9afda919
 Variables:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/Variables
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Variables
-  commit: cc45b2cb8246e47a16a0b6ba36438ba1a95c8c8c
+  commit: 5af47b48793ddeb21af116c71edc3dd41b9d0584
 VariablesLua:
   branch: master
   path: extensions/VariablesLua
   repo_url: https://github.com/Liquipedia/VariablesLua
   commit: a56a46b0f1c655bc0739aa198f900c26e97be631
 Vector:
-  branch: REL1_43
+  branch: REL1_47
   path: skins/Vector
   repo_url: https://github.com/wikimedia/mediawiki-skins-Vector
-  commit: 120aad243b1b8a0c82f5ddb5cf08a6f5caf46da5
+  commit: 62d177bdb5722ed2a846c6c4060ad4c75b11b15c
 Video:
   branch: master
   path: extensions/Video
   repo_url: https://github.com/wikimedia/mediawiki-extensions-Video
   commit: 6a43347c27913de7ca2dcfb0fd26a90f611989e0
 VisualEditor:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/VisualEditor
   repo_url: https://github.com/wikimedia/mediawiki-extensions-VisualEditor
   shallow_submodules: true
-  commit: 02f41840c1c42803acb7f4d4be1caffb75fb6bd8
+  commit: 7905d473f637ba0a144053a1d0722e6b8cb4b011
 VoteNY:
   branch: master
   path: extensions/VoteNY
   repo_url: https://github.com/wikimedia/mediawiki-extensions-VoteNY
   commit: 1b0b492b9f878fcbbc3823e0b6e0f456ee6ccf11
 WikiEditor:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/WikiEditor
   repo_url: https://github.com/wikimedia/mediawiki-extensions-WikiEditor
-  commit: bedcf2bb52c313283cca1a9772e5e4e16503500d
+  commit: 5c765dc73209bbcaa1c0011dec65ebdce80767bb
 WikiLove:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/WikiLove
   repo_url: https://github.com/wikimedia/mediawiki-extensions-WikiLove
-  commit: 52335028dd589d6d55260c7169d1b406a1baeee8
+  commit: 77a8e2bb20cb3259613ad0298b11591ec874d147
 WikiSEO:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/WikiSEO
   repo_url: https://github.com/wikimedia/mediawiki-extensions-WikiSEO
-  commit: b66ac6f99666244402e025c757beeb38c195d631
+  commit: 25302acbefe846debf762409dc175bfb8a0689af
 WikiTextLoggedInOut:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/WikiTextLoggedInOut
   repo_url: https://github.com/wikimedia/mediawiki-extensions-WikiTextLoggedInOut
-  commit: 4fb792315279276b9723d2c91f30e53296a10c07
+  commit: f1881dce070c1d6a513c5aea11791b5f3a8b4f81
 YouTube:
   branch: main
   path: extensions/YouTube
@@ -1240,10 +1240,10 @@ cldr:
   repo_url: https://github.com/wikimedia/mediawiki-extensions-cldr
   commit: d5c49c2890b9f5e0189dffd3ef9243e29fb324fe
 wikihiero:
-  branch: REL1_43
+  branch: REL1_47
   path: extensions/wikihiero
   repo_url: https://github.com/wikimedia/mediawiki-extensions-wikihiero
-  commit: 12efa725391b5ed1f0ecf64b23c0c277cde12fef
+  commit: 307c2574d4a9ddbe7362b45e2db6feca8a24929a
 Telelytics:
   branch: main
   path: extensions/Telelytics
@@ -1377,6 +1377,7 @@ ToastNotifications:
   repo_url: https://gitlab.com/telepedia/extensions/mediawiki-toast.git
   commit: d394946c3a221b465efa86c5028de240e0532f06
 SearchDigest:
-  branch: REL1_43
+  branch: main
   path: extensions/SearchDigest
   repo_url: https://github.com/weirdgloop/mediawiki-extensions-SearchDigest.git
+  commit: 7e2876fb7b75453ceb27f3840552452dfa763c8f
