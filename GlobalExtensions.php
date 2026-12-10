@@ -8,7 +8,6 @@ wfLoadExtensions( [
 	'GTag',
 	'TelepediaAds',
 	'ProtectSite',
-	'Echo',
 	'CheckUser',
 	'Nuke',
 	'Scribunto',
