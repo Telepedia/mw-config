@@ -811,6 +811,9 @@ $wgConf->settings += [
 			],
 			'virtual-oauth' => [
 				'db' => 'metawiki'
+			],
+			'virtual-beacon' => [
+				'db' => 'centralauth'
 			]
 		]
 	],
