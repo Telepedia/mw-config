@@ -27,6 +27,8 @@ COPY docker/extensions.yaml docker/fetch-extensions.py ./
 RUN --mount=type=secret,id=github_token \
     --mount=type=secret,id=gitlab_user \
     --mount=type=secret,id=gitlab_token \
+    --mount=type=cache,target=/var/cache/mwfetch \
+    --mount=type=cache,target=/tmp/composer/cache \
     if [ -s /run/secrets/github_token ]; then \
         gh=$(cat /run/secrets/github_token); \
         git config --global url."https://x-access-token:${gh}@github.com/".insteadOf "https://github.com/"; \
@@ -37,12 +39,13 @@ RUN --mount=type=secret,id=github_token \
         git config --global url."https://${gu}:${gt}@gitlab.com/telepedia/".insteadOf "https://gitlab.com/telepedia/"; \
     fi; \
     git config --global url."https://github.com/wikimedia/VisualEditor".insteadOf "https://gerrit.wikimedia.org/r/VisualEditor/VisualEditor"; \
-    python3 fetch-extensions.py \
+    MW_FETCH_CACHE=/var/cache/mwfetch python3 fetch-extensions.py \
     && rm -f fetch-extensions.py extensions.yaml \
     && rm -rf .git /root/.gitconfig
 
 COPY docker/composer.local.json ./composer.local.json
-RUN composer config --no-plugins platform.php 8.5.13 \
+RUN --mount=type=cache,target=/tmp/composer/cache \
+    composer config --no-plugins platform.php 8.5.13 \
     && composer install --no-dev --no-interaction --prefer-dist --ignore-platform-reqs \
     && composer update --no-dev --no-interaction --prefer-dist --ignore-platform-reqs \
     && composer dump-autoload --no-dev --optimize --classmap-authoritative --ignore-platform-reqs
