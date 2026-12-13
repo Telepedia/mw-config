@@ -1341,7 +1341,7 @@ CreateWiki:
   github: true
   private: true
   composer: true
-  commit: 635a6a559a51732a2bc718e1ff27aee900204db5
+  commit: 100266ea2bfd68fad8b3bad3a553acc6c39090c4
 RequestToBeForgotten:
   branch: main
   path: extensions/RequestToBeForgotten
