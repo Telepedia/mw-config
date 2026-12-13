@@ -1316,7 +1316,7 @@ TelepediaCore:
   path: extensions/TelepediaCore
   repo_url: https://github.com/telepedia/telepediacore
   composer: true
-  commit: ccff9c4fa9ddb7ff4cf7707580f7c7ae4d08a64d
+  commit: 2166d61011a3a2275f9dd79fa9351a9a89097b7a
 Citizen:
   branch: main
   path: skins/Citizen
@@ -1341,7 +1341,7 @@ CreateWiki:
   github: true
   private: true
   composer: true
-  commit: 100266ea2bfd68fad8b3bad3a553acc6c39090c4
+  commit: db85bf5981e9a73914bb691eaa9c378004fc4d49
 RequestToBeForgotten:
   branch: main
   path: extensions/RequestToBeForgotten
