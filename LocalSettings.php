@@ -813,6 +813,9 @@ $wgConf->settings += [
 			],
 			'virtual-beacon' => [
 				'db' => 'centralauth'
+			],
+			'virtual-snapshotter' => [
+				'db' => 'centralauth'
 			]
 		]
 	],
