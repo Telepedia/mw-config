@@ -1310,7 +1310,7 @@ ConfigCentre:
   repo_url: git@github.com:Telepedia/mediawiki-extensions-configcentre.git
   github: true
   private: true
-  commit: 387ec6643ee42f99c8d9f1a6c3f45809dc70afda
+  commit: dc9037e28baa17aac621c6be8b8a149bbd7bcf8e
 TelepediaCore:
   branch: main
   path: extensions/TelepediaCore
