@@ -1392,3 +1392,9 @@ Prism:
   repo_url: git@github.com:Telepedia/mediawiki-skins-prism.git
   github: true
   private: true
+Snapshotter:
+  branch: main
+  path: extensions/Snapshotter
+  repo_url: git@github.com:Telepedia/mediawiki-extensions-snapshotter.git
+  github: true
+  private: true
