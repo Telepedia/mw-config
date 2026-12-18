@@ -955,7 +955,9 @@ $wgConf->settings += [
 				'no-createwiki',
 				'configcentre-restricted',
 				'request-to-be-forgotten-admin',
-				'oathauth-recover-for-user'
+				'oathauth-recover-for-user',
+				'renameuser-global',
+				'logout'
 		]
 	],
 	'wgConfigCentreSettingGroups' => [

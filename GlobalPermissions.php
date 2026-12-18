@@ -182,7 +182,8 @@ final class GlobalPermissions {
         'configcentre' => true,
         'configcentre-restricted' => true,
         'editinterface-platform' => true,
-        'request-to-be-forgotten-admin' => true
+        'request-to-be-forgotten-admin' => true,
+        'snapshotter-request' => true
     ]);
 
     $globals['wgGroupPermissions']['global-bot'] = [
