@@ -1030,6 +1030,9 @@ $wgConf->settings += [
 	],
 	'wgWikiClosurePageThreshold' => [
 		'default' => 15
+	],
+	'wgSnapshotterDispatcher' => [
+		'default' => 'maintenance'
 	]
 ];
 
