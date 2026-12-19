@@ -1330,10 +1330,10 @@ SitemapOnTheFly:
 MissingWiki:
   branch: main
   path: extensions/MissingWiki
-  repo_url: https://gitlab.com/telepedia/extensions/missingwiki
+  repo_url: git@github.com:Telepedia/mediawiki-extensions-missingwiki.git
   private: true
-  gitlab: true
-  commit: be6c5f7ad2bcf178178707ca4f168e79a8c89b76
+  github: true
+  commit: d3536be57064f548f8d9edfb806e27e1ed1931ff
 CreateWiki:
   branch: main
   path: extensions/CreateWiki
