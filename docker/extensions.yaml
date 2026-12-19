@@ -1398,3 +1398,4 @@ Snapshotter:
   repo_url: git@github.com:Telepedia/mediawiki-extensions-snapshotter.git
   github: true
   private: true
+  commit: d864b08d7fbf80a0835f65de9174085f0d33d238
