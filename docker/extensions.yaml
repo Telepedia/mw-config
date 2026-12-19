@@ -1310,7 +1310,7 @@ ConfigCentre:
   repo_url: git@github.com:Telepedia/mediawiki-extensions-configcentre.git
   github: true
   private: true
-  commit: dc9037e28baa17aac621c6be8b8a149bbd7bcf8e
+  commit: 1dc0d867ecd42d26c2385deded59722caa0cde8d
 TelepediaCore:
   branch: main
   path: extensions/TelepediaCore
@@ -1398,4 +1398,4 @@ Snapshotter:
   repo_url: git@github.com:Telepedia/mediawiki-extensions-snapshotter.git
   github: true
   private: true
-  commit: ed11da164b7a15f6d6953b7a2ed1b3f4bed5620c
+  commit: 0e79d168bb63620b39b509ea10a6aab1d94acac8
