@@ -111,7 +111,7 @@ EXPOSE 8080
 
 # Job Runner stuffs
 FROM php:8.5-cli-trixie AS conductor
-ARG CONDUCTOR_VERSION=v1.0.2
+ARG CONDUCTOR_VERSION=v1.0.3
 RUN --mount=type=secret,id=github_token \
     set -eu; \
     token="$(cat /run/secrets/github_token)"; \
