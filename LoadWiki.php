@@ -1,7 +1,13 @@
 <?php
+use MediaWiki\Config\ServiceOptions;
 use MediaWiki\Config\SiteConfiguration;
 use MediaWiki\Languages\Data\Names;
+use MediaWiki\ObjectCache\ObjectCacheFactory;
 use MediaWiki\Registration\ExtensionRegistry;
+use Psr\Log\NullLogger;
+use Telepedia\ConfigCentre\Permissions\PermissionChanges;
+use Telepedia\ConfigCentre\Permissions\PermissionDefaults;
+use Telepedia\ConfigCentre\Permissions\PermissionDefaultsFactory;
 use Wikimedia\ObjectCache\RedisBagOStuff;
 use Wikimedia\Rdbms\Database;
 use Wikimedia\Rdbms\DatabaseFactory;
@@ -935,6 +941,132 @@ class LoadWiki {
 				$wgConf->settings['wgGroupsRemoveFromSelf']['default'][$groupName][] = $removeSelf;
 			}
 		}
+	}
+
+	/**
+	 * Set the permissions for this wiki. Wikis which have been switched over get the defaults from MediaWiki and their
+	 * extensions, with the changes the wiki made to them. Every other wiki uses the lists in cc_permissions.
+	 *
+	 * This MUST be called from LocalSettings once all of the config is set, and before GlobalPermissions adds to it
+	 *
+	 * @param array &$globals config for this wiki, from SiteConfiguration::getAll()
+	 * @return void
+	 */
+	public function applyPermissions( array &$globals ): void {
+		$changes = empty( $globals['wgConfigCentreUsePermissionChanges'] ) ? null : $this->getPermissionChanges();
+
+		if ( $changes === null ) {
+			// onMediaWikiServices() only resets what is set here, so without this a wiki with nothing stored for one
+			// of these would be given whatever extensions declare
+			$globals += [
+				'wgGroupPermissions' => [],
+				'wgAddGroups' => [],
+				'wgRemoveGroups' => [],
+				'wgGroupsAddToSelf' => [],
+				'wgGroupsRemoveFromSelf' => [],
+			];
+			return;
+		}
+
+		// extensions are only queued at this point, so ConfigCentre's classes can't be autoloaded yet
+		global $wgExtensionDirectory;
+		$directory = "$wgExtensionDirectory/ConfigCentre/includes/Permissions";
+		require_once "$directory/PermissionDefaults.php";
+		require_once "$directory/PermissionDefaultsFactory.php";
+		require_once "$directory/PermissionChanges.php";
+
+		$permissions = PermissionChanges::newFromRows( $changes )->applyTo(
+			$this->getPermissionDefaults(
+				$globals['wgConfigCentreProhibitedPermissions'] ?? [],
+				$globals['wgConfigCentreProhibitedPermissionsAllowedByDefault'] ?? []
+			)
+		);
+
+		foreach (
+			[ 'wgGroupPermissions', 'wgAddGroups', 'wgRemoveGroups', 'wgGroupsAddToSelf', 'wgGroupsRemoveFromSelf' ]
+			as $setting
+		) {
+			$globals[$setting] = [];
+		}
+
+		foreach ( $permissions->getGroups() as $group ) {
+			$globals['wgGroupPermissions'][$group] = array_fill_keys( $permissions->getPermissions( $group ), true );
+			$globals['wgAddGroups'][$group] = $permissions->getAddGroups( $group );
+			$globals['wgRemoveGroups'][$group] = $permissions->getRemoveGroups( $group );
+			$globals['wgGroupsAddToSelf'][$group] = $permissions->getAddSelf( $group );
+			$globals['wgGroupsRemoveFromSelf'][$group] = $permissions->getRemoveSelf( $group );
+		}
+	}
+
+	/**
+	 * Get the default permissions for the extensions this wiki has queued. Reading all of the extension.json files takes
+	 * a few milliseconds, so this is cached and shared with any other wiki that has the same extensions
+	 *
+	 * @param array $prohibited
+	 * @param array $allowedByDefault prohibited permissions which groups can still have by default
+	 * @return PermissionDefaults
+	 */
+	private function getPermissionDefaults( array $prohibited, array $allowedByDefault ): PermissionDefaults {
+		$queue = ExtensionRegistry::getInstance()->getQueue();
+		$cache = ObjectCacheFactory::makeLocalServerCache( 'configcentre' );
+
+		return $cache->getWithSetCallback(
+			$cache->makeGlobalKey( 'configcentre-permission-defaults', 'v0', md5( json_encode( [
+				MW_VERSION,
+				$queue,
+				$prohibited,
+				$allowedByDefault,
+				filemtime( ( new ReflectionClass( PermissionDefaultsFactory::class ) )->getFileName() ),
+			] ) ) ),
+			$cache::TTL_DAY,
+			static fn () => ( new PermissionDefaultsFactory(
+				new ServiceOptions(
+					PermissionDefaultsFactory::CONSTRUCTOR_OPTIONS,
+					[
+						'ConfigCentreProhibitedPermissions' => $prohibited,
+						'ConfigCentreProhibitedPermissionsAllowedByDefault' => $allowedByDefault,
+					]
+				),
+				new NullLogger()
+			) )->newFromManifests( array_keys( $queue ) )
+		);
+	}
+
+	/**
+	 * Get what this wiki changed from the default permissions, either from the cache or the database
+	 *
+	 * @return array|null null if the wiki's permissions have not been migrated yet
+	 */
+	private function getPermissionChanges(): ?array {
+		$key = $this->cache->makeGlobalKey( 'configcentre', 'permissionChanges', 'v0', $this->wikiId );
+		$changes = $this->commandLineMode ? false : $this->cache->get( $key );
+
+		if ( !is_array( $changes ) ) {
+			$res = $this->getDB()->newSelectQueryBuilder()
+				->select( [ 'group_name', 'change_type', 'change_value', 'change_added' ] )
+				->from( 'cc_permission_changes' )
+				->where( [ 'wiki_id' => $this->wikiId ] )
+				->caller( __METHOD__ )
+				->fetchResultSet();
+
+			$changes = [];
+			foreach ( $res as $row ) {
+				$changes[] = (array)$row;
+			}
+
+			if ( !$this->commandLineMode ) {
+				$this->cache->set( $key, $changes, $this->cache::TTL_DAY );
+			}
+		}
+
+		// the migration always saves at least one row, so this wiki was switched over without being migrated. Using only
+		// the defaults would undo everything it changed, such as making a private wiki public
+		if ( !$changes && $this->permissions ) {
+			error_log( "ConfigCentre: permissions for {$this->dbName} have not been migrated, using cc_permissions" );
+			return null;
+		}
+
+		return $changes;
 	}
 
 	/**
