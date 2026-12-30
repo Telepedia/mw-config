@@ -906,7 +906,6 @@ $wgConf->settings += [
 				'mwoauthviewprivate',
 				'mwoauthviewsuppressed',
 				'oathauth-api-all',
-				'oathauth-enable',
 				'oathauth-disable-for-user',
 				'oathauth-verify-user',
 				'oathauth-view-log',
