@@ -848,6 +848,37 @@ $wgConf->settings += [
 	'wgConfigCentreIsBeta' => [
 		'default' => true
 	],
+	// Temp feature flag for migration of permissions
+	'wgConfigCentreUsePermissionChanges' => [
+		'default' => false,
+	],
+	// Prohibited permissions (below) are taken away from every group, even if MediaWiki or an extension gives them out by
+	// default. These are the exceptions: groups keep them if they have them by default, but wikis can't change who does
+	'wgConfigCentreProhibitedPermissionsAllowedByDefault' => [
+		'default' => [
+			'autocreateaccount',
+			'editmyoptions',
+			'editmyprivateinfo',
+			'editmywatchlist',
+			'editsitecss',
+			'editsitejs',
+			'editsitejson',
+			'editusercss',
+			'edituserjs',
+			'edituserjson',
+			'globalblock-whitelist',
+			'ipblock-exempt',
+			'logout',
+			'mwoauthmanagemygrants',
+			'read',
+			'skipcaptcha',
+			'titleblacklistlog',
+			'torunblocked',
+			'viewmyprivateinfo',
+			'viewmywatchlist',
+			'writeapi',
+		],
+	],
 	'wgConfigCentreProhibitedPermissions' => [
 		'default' => [
 				'abusefilter-access-protected-vars',
@@ -1042,6 +1073,7 @@ $wgConf->settings += [
 // configuration. When MediaWikiServices is called, we then will overwrite $GLOBALS again with our custom configuration
 // this ensures that anything added AFTER (such as permissions to groups from extensions) will be disregarded
 $globals = $wgConf->getAll( $wgDBname );
+$wi->applyPermissions( $globals );
 
 require_once __DIR__ . '/GlobalPermissions.php';
 
