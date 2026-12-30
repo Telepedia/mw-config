@@ -850,6 +850,8 @@ $wgConf->settings += [
 	],
 	'wgConfigCentreProhibitedPermissions' => [
 		'default' => [
+				'abusefilter-access-protected-vars',
+				'abusefilter-protected-vars-log',
 				'abusefilter-hide-log',
 				'abusefilter-hidden-log',
 				'abusefilter-modify-global',
