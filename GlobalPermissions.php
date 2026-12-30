@@ -55,6 +55,7 @@ final class GlobalPermissions {
     // groups can do.
     // @ April 2025 edition
     $globals['wgGroupPermissions']['staff'] = array_merge( $globals['wgGroupPermissions']['saber'], [
+        'abusefilter-access-protected-vars' => true,
         'addvideo' => true,
         'analytics' => true,
         'apihighlimits' => true,
