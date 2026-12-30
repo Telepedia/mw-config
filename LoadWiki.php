@@ -553,7 +553,7 @@ class LoadWiki {
 		if ( empty( $this->extensions ) ) {
 			$db = $this->getDB();
 
-			// extensions + defaults
+			// we need to load every available extension so we can recursively resolve dependencies
 			$res = $db->newSelectQueryBuilder()->select( [
 				// ae = cc_allowed_extensions
 				'ae.extension_id',
@@ -561,26 +561,24 @@ class LoadWiki {
 				'ae.extension_folder',
 				'ae.extension_dependencies',
 				'ae.extension_default',
-				'ae.type'
+				'ae.type',
+				'enabled_on' => 'ce.wiki_id'
 			] )->from( 'cc_allowed_extensions', 'ae' )->leftJoin(
 				'cc_extensions',
 				'ce',
 				'ae.extension_id = ce.extension_key AND ce.wiki_id = ' . $db->addQuotes( $this->wikiId )
 			)->where( [
-				'ae.deleted' => 0,
-				$db->makeList( [
-					'ce.wiki_id IS NOT NULL',
-					// Explicitly enabled for this wiki
-					'ae.extension_default' => 1
-					// default extension
-				], ISQLPlatform::LIST_OR )
+				'ae.deleted' => 0
 			] )->caller( __METHOD__ . "::getExtensions" )->fetchResultSet();
 
 			$enabledExtensions = [];
 			$extensionDependencies = [];
 
 			foreach ( $res as $row ) {
-				$enabledExtensions[] = $row->extension_id;
+				// explicitly enabled for this wiki, or a default extension
+				if ( $row->enabled_on !== null || (int)$row->extension_default === 1 ) {
+					$enabledExtensions[] = $row->extension_id;
+				}
 
 				// Extension may have dependencies, in which case add those too
 				if ( !empty( $row->extension_dependencies ) ) {
