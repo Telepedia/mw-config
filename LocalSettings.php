@@ -850,7 +850,7 @@ $wgConf->settings += [
 	],
 	// Temp feature flag for migration of permissions
 	'wgConfigCentreUsePermissionChanges' => [
-		'default' => false,
+		'default' => true,
 	],
 	// Prohibited permissions (below) are taken away from every group, even if MediaWiki or an extension gives them out by
 	// default. These are the exceptions: groups keep them if they have them by default, but wikis can't change who does
@@ -1091,9 +1091,6 @@ $globals['wgCookieSameSite'] = null;
 $globals['wgCookiePath'] = '/';
 
 $globals['wgGroupPermissions']['bot']['skipcaptcha'] = true;
-
-// Echo's REL1_43 security fix gates notifications on this right; it grants it via extension.json, which we discard (PLAT-87)
-$globals['wgGroupPermissions']['*']['echo-read-notifications'] = true;
 
 $globals['wgExtraNamespaces'][2900] = "Map";
 $globals['wgExtraNamespaces'][2901] = "Map_talk";
