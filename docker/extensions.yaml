@@ -1310,7 +1310,7 @@ ConfigCentre:
   repo_url: git@github.com:Telepedia/mediawiki-extensions-configcentre.git
   github: true
   private: true
-  commit: 1dc0d867ecd42d26c2385deded59722caa0cde8d
+  commit: afbbb7f6a94e53fbe2687bd359116919bab2140d
 TelepediaCore:
   branch: main
   path: extensions/TelepediaCore
@@ -1341,7 +1341,7 @@ CreateWiki:
   github: true
   private: true
   composer: true
-  commit: db85bf5981e9a73914bb691eaa9c378004fc4d49
+  commit: 88bced26bc993a051870df45810668766396405d
 RequestToBeForgotten:
   branch: main
   path: extensions/RequestToBeForgotten
