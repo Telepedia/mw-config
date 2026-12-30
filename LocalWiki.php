@@ -124,25 +124,10 @@ switch ( $wi->dbName ) {
 		$wgAdsEnabled = false;
 		break;
 
-	case 'duneawakeningwiki':
-		wfLoadExtension( 'Cargo' );
-		$wgAdsEnabled = false;
-		break;
-
-    case 'testingoawiki':
-		wfLoadExtension( 'Cloudflare' );
-		$wgDebugLogGroups['Cloudflare'] = "/var/log/mediawiki/debug-testingoa.log";
-		break;
-
 	case 'landmanwiki':
 		$wgAdsEnabled = false;
 		break;	
 
-	case 'loginwiki':
-		$wgAdsEnabled = false;
-		$tpUseCentralAuth = false;
-		break;	
-	
 	case 'harvesterwiki':
 		$wgDefaultUserOptions['vector-theme'] = 'night';
 		$wgVectorNightMode['beta'] = true;
