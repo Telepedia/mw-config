@@ -627,7 +627,9 @@ class LoadWiki {
 		}
 
 		// add them to the registry to be queued later on heh
-		global $wgExtensionDirectory, $wgStyleDirectory;
+		global $wgExtensionDirectory, $wgStyleDirectory, $wgConfigCentreWikiManifests;
+
+		$alreadyQueued = ExtensionRegistry::getInstance()->getQueue();
 
 		foreach ( $this->extensions as $extensionData ) {
 
@@ -643,6 +645,13 @@ class LoadWiki {
 				}
 			}
 		}
+
+		// Store what was loaded by ConfigCentre for this wiki. This is a slight hack to allow Meta Wiki to know which
+		// find out what extensions are loaded on another wiki
+		// @see \Telepedia\ConfigCentre\Extensions\ConfigCentreExtensionService::getManifests()
+		$wgConfigCentreWikiManifests = array_keys(
+			array_diff_key( ExtensionRegistry::getInstance()->getQueue(), $alreadyQueued )
+		);
 	}
 
 	/**
