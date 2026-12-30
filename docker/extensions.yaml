@@ -1400,3 +1400,7 @@ Snapshotter:
   github: true
   private: true
   commit: 0e79d168bb63620b39b509ea10a6aab1d94acac8
+ArrayFunctions:
+  branch: REL1_47
+  path: extensions/ArrayFunctions
+  repo_url: https://github.com/wikimedia/mediawiki-extensions-ArrayFunctions.git
